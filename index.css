@@ -1,0 +1,478 @@
+/* ---------- Global Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #222;
+  overflow-x: hidden;
+}
+
+/* ---------- Navbar ---------- */
+nav {
+  width: 100%;
+  height: 80px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav img {
+  height: 60px;
+  width: auto;
+}
+
+.nav-item a {
+  margin: 0 18px;
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.nav-item a:hover {
+  color: #e60000;
+}
+
+.lst svg {
+  margin: 0 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.lst svg:hover {
+  color: #e60000;
+  transform: scale(1.1);
+}
+
+.lst img {
+  height: 35px;
+  width: auto;
+  margin-left: 10px;
+}
+
+/* ---------- Home Banner ---------- */
+
+/* ---------- Home Banner ---------- */
+.home-banner {
+  position: relative;
+  background: url("assests/images/car.webp") center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* move content to top */
+  align-items: flex-start;     /* align content to left */
+  color: white;
+  background-blend-mode: multiply;
+  background-color: rgba(0,0,0,0.4);
+  padding: 80px 100px; /* space from top and left edges */
+  text-align: left;
+}
+
+.home-banner h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  color: red;
+}
+
+.home-banner p {
+  font-size: 1.2rem;
+  color: #ddd;
+}
+
+
+/* ---------- Vehicle Boxes ---------- */
+/* ---------- Vehicle Section (Updated) ---------- */
+.box, .hr, .ph {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 60px;                /* more space between cards */
+  margin: 80px auto;
+  padding: 0 60px;
+}
+
+.box a, .hr a, .ph a {
+  text-decoration: none;
+  color: #000;
+  width: 360px;             /* slightly wider cards */
+  background-color: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.box a:hover, .hr a:hover, .ph a:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.box img, .hr img, .ph img {
+  width: 100%;
+  height: 260px;             /* increased image height */
+  object-fit: cover;
+  border-bottom: 3px solid #e60000; /* Mahindra red accent */
+}
+
+.box ul, .hr ul, .ph ul {
+  list-style: none;
+  margin: 18px 22px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #111;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.box ul i, .hr ul i, .ph ul i {
+  color: #e60000;
+  font-size: 1.1rem;
+  transition: transform 0.2s ease;
+}
+
+.box a:hover i, .hr a:hover i, .ph a:hover i {
+  transform: translateX(3px);
+}
+
+/* ---------- Responsive Layout ---------- */
+@media (max-width: 1100px) {
+  .box, .hr, .ph {
+    gap: 40px;
+    padding: 0 40px;
+  }
+
+  .box a, .hr a, .ph a {
+    width: 300px;
+  }
+
+  .box img, .hr img, .ph img {
+    height: 230px;
+  }
+}
+
+@media (max-width: 768px) {
+  .box, .hr, .ph {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 0 20px;
+  }
+
+  .box a, .hr a, .ph a {
+    width: 90%;
+  }
+
+  .box img, .hr img, .ph img {
+    height: 220px;
+  }
+}
+
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 900px) {
+  .box a, .hr a, .ph a {
+    width: 90%;
+  }
+  .box, .hr, .ph {
+    gap: 20px;
+    padding: 0 20px;
+  }
+}
+
+
+/* ---------- FAQ Section ---------- */
+.faqs {
+  background-color: #f9f9f9;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.faqs h1 {
+  font-size: 2.5rem;
+  color: #e60000;
+  margin-bottom: 40px;
+}
+
+.faq-item-set, .faq-item-set1, .faq-item-set2, .faq-item-set3 {
+  margin: 20px auto;
+  max-width: 800px;
+  text-align: left;
+}
+
+.faq-question {
+  background-color: #fff;
+  color: #222;
+  font-size: 1.1rem;
+  width: 100%;
+  border: 2px solid #e60000;
+  border-radius: 10px;
+  padding: 15px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.faq-question:hover {
+  background-color: #e60000;
+  color: #fff;
+}
+
+.faq-item-set p,
+.faq-item-set1 p,
+.faq-item-set2 p,
+.faq-item-set3 p {
+  display: none;
+  background-color: #fff;
+  padding: 15px 20px;
+  border-radius: 0 0 10px 10px;
+  margin-top: 5px;
+  line-height: 1.6;
+}
+
+/* ---------- Quick Links ---------- */
+.s2 {
+  text-align: center;
+  padding-top: 50px;
+}
+
+.s2 h1 {
+  color: #e60000;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+}
+
+/* ---------- Footer ---------- */
+.mahindra-footer {
+  background-color: #111;
+  color: #ccc;
+  padding: 60px 40px;
+  margin-top: 60px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #333;
+  padding-bottom: 20px;
+  margin-bottom: 40px;
+}
+
+.footer-logo img {
+  width: 120px;
+  height: auto;
+}
+
+.footer-logo i {
+  color: #ccc;
+  font-size: 1.4rem;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.footer-logo i:hover {
+  color: #e60000;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-column {
+  width: 200px;
+  margin: 20px;
+}
+
+.footer-column h3 {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column ul li {
+  margin: 8px 0;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ccc;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #e60000;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.footer-bottom-links a {
+  text-decoration: none;
+  color: #ccc;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.footer-bottom-links a:hover {
+  color: #e60000;
+}
+
+.footer-bottom p {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 900px) {
+  nav {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+  }
+
+  .nav-item {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .box, .hr, .ph, .r2 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-column {
+    width: 100%;
+    text-align: center;
+  }
+}
+/* ---------- Business Section (r2) ---------- */
+.r2 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;               /* space between cards */
+  margin: 80px auto;
+  padding: 0 60px;
+}
+
+.r2 a {
+  position: relative;
+  width: 370px;            /* card width */
+  height: 260px;           /* card height */
+  text-decoration: none;
+  color: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.r2 a:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+.r2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.r2 a:hover img {
+  transform: scale(1.05);
+}
+
+/* Overlay Gradient for Text Visibility */
+.r2 a::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 45%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+  z-index: 1;
+}
+
+/* Vehicle Title and Icon */
+.r2 ul {
+  position: absolute;
+  bottom: 18px;
+  left: 20px;
+  list-style: none;
+  z-index: 2;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.r2 ul i {
+  color: #e60000; /* Mahindra Red */
+  font-size: 1.1rem;
+  transition: transform 0.3s ease;
+}
+
+.r2 a:hover ul i {
+  transform: translateX(4px);
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 1100px) {
+  .r2 {
+    gap: 40px;
+  }
+  .r2 a {
+    width: 320px;
+    height: 230px;
+  }
+}
+
+@media (max-width: 768px) {
+  .r2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+  }
+  .r2 a {
+    width: 90%;
+    height: 220px;
+  }
+}
+
